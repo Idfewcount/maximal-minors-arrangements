@@ -77,13 +77,13 @@ computational appendix of the manuscript.
 
 The nine-variable chart has minimal graded free resolution
 
-$$0\longrightarrow S(-7)\longrightarrow S(-1)^7\oplus S(-6)^3\longrightarrow\operatorname{Der}(-\log f'_{3,5})\longrightarrow0.$$
+$$0\longrightarrow S(-7)\longrightarrow S(-1)^7\oplus S(-6)^3\longrightarrow\mathrm{Der}(-\log f'_{3,5})\longrightarrow0.$$
 
 The radical of the relevant Fitting ideal is $(c_3,c_4,c_5)$.
 
 The full module has minimal graded free resolution
 
-$$0\longrightarrow R(-11)^3\longrightarrow R(-1)^{13}\oplus R(-10)^5\longrightarrow\operatorname{Der}(-\log D_{3,5})\longrightarrow0.$$
+$$0\longrightarrow R(-11)^3\longrightarrow R(-1)^{13}\oplus R(-10)^5\longrightarrow\mathrm{Der}(-\log D_{3,5})\longrightarrow0.$$
 
 Together with the geometric arguments in the paper, these computations
 establish that $D_{3,5}$ is not free, that its non-free locus consists exactly
@@ -155,7 +155,7 @@ The manuscript records the following results, up to the action of $S_5$:
 - a bowtie example with the same transversal characteristic polynomial as
   $D_0$, but a non-free total divisor with resolution
 
-$$0\longrightarrow R(-5)^3\longrightarrow R(-1)^{13}\oplus R(-4)^5\longrightarrow\operatorname{Der}(-\log D_{\mathcal I})\longrightarrow0.$$
+$$0\longrightarrow R(-5)^3\longrightarrow R(-1)^{13}\oplus R(-4)^5\longrightarrow\mathrm{Der}(-\log D_{\mathcal I})\longrightarrow0.$$
 
 These examples distinguish freeness of the full divisor from freeness of
 its transversal arrangements and from their characteristic polynomial.
