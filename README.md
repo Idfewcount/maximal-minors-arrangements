@@ -88,7 +88,7 @@ $$0\longrightarrow R(-11)^3\longrightarrow R(-1)^{13}\oplus R(-10)^5\longrightar
 Together with the geometric arguments in the paper, these computations
 establish that $D_{3,5}$ is not free, that its non-free locus consists exactly
 of the matrices of rank at most two, and that the number of local minimal
-generators at $p$ is $18-\mathrm{{rank}M(p)$.
+generators at $p$ is $18-\mathrm{rank}M(p)$.
 
 Expected degrees of minimal generators in the rank-$(m-1)$ charts:
 
