@@ -1,0 +1,45 @@
+name: Verify computational results
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+
+    strategy:
+      fail-fast: false
+      matrix:
+        script:
+          - maxminors_computations
+          - free_total_space
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Macaulay2
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y macaulay2
+          M2 --version
+
+      - name: Run computations
+        shell: bash
+        run: |
+          set -o pipefail
+          M2 --version | tee version.txt
+          M2 --script "${{ matrix.script }}.m2" 2>&1 | tee "${{ matrix.script }}_output.txt"
+
+      - name: Save computational results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.script }}-results
+          path: |
+            version.txt
+            ${{ matrix.script }}_output.txt
